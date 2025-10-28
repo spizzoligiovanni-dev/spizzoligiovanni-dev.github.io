@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Officina Ippoliti Nicholas – Meccanica, Gomme, Tagliandi</title>
+  <meta name="description" content="Officina di Ippoliti Nicholas: meccanica, tagliandi, diagnosi, gomme, elettrauto, clima. Prenota un intervento o chiedi un preventivo." />
+  <meta name="theme-color" content="#0f7ae5" />
+  <link rel="canonical" href="https://tuo-dominio-o-github-pages-url/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Officina Ippoliti Nicholas – Meccanica, Gomme, Tagliandi" />
+  <meta property="og:description" content="Assistenza completa: meccanica, gomme, diagnosi, elettrauto, ricarica clima. Prenota ora." />
+  <meta property="og:url" content="https://tuo-dominio-o-github-pages-url/" />
+  <meta property="og:image" content="https://tuo-dominio-o-github-pages-url/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <style>
+    :root{
+      --brand:#0f7ae5;
+      --brand-2:#4f46e5;
+      --accent:#f59e0b;
+      --bg:#0b1220;
+      --panel:#0f172a;
+      --muted:#94a3b8;
+      --text:#e5e7eb;
+      --white:#ffffff;
+      --shadow:0 10px 30px rgba(2,8,23,.35);
+      --radius:14px;
+      --radius-sm:10px;
+      --ring:0 0 0 3px rgba(79,70,229,.35);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,sans-serif;
+      background: radial-gradient(1200px 800px at 80% -10%, #14203a 0%, transparent 60%) , #0b1220;
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1100px;margin:0 auto;padding:0 1rem}
+    section{padding:64px 0}
+    h1,h2,h3{line-height:1.2;margin:0 0 14px}
+    h1{font-size:clamp(28px,4.5vw,44px);letter-spacing:-0.02em}
+    h2{font-size:clamp(22px,3.5vw,32px)}
+    h3{font-size:clamp(18px,2.2vw,22px)}
+    p{margin:0 0 12px;color:#cbd5e1}
+
+    /* Header */
+    header{
+      position:sticky;top:0;z-index:50;
+      background:rgba(11,18,32,.7);
+      backdrop-filter:saturate(140%) blur(8px);
+      border-bottom:1px solid rgba(148,163,184,.15);
+    }
+    .nav{
+      height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px
+    }
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:#e2e8f0}
+    .logo .mark{
+      width:34px;height:34px;border-radius:10px;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      display:grid;place-items:center;box-shadow:var(--shadow)
+    }
+    .logo svg{fill:white}
+    .menu{display:flex;gap:18px;align-items:center}
+    .menu a{color:#cbd5e1;opacity:.92}
+    .menu a:hover{color:#fff}
+    .cta{
+      display:inline-flex;align-items:center;gap:10px;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      color:#fff;padding:10px 14px;border-radius:999px;font-weight:600;
+      box-shadow:var(--shadow)
+    }
+    .ghost{border:1px solid rgba(148,163,184,.25);padding:9px 13px;border-radius:999px}
+    .mobile{display:none}
+    #menuToggle{display:none}
+
+    @media (max-width: 900px){
+      .desktop{display:none}
+      .mobile{display:block}
+      #menuToggle{
+        display:inline-flex;align-items:center;justify-content:center;
+        width:40px;height:40px;border-radius:10px;border:1px solid rgba(148,163,184,.25);
+        background:#0f172a;color:#e2e8f0
+      }
+      .menu-panel{
+        position:absolute;left:0;right:0;top:64px;background:#0b1220;border-bottom:1px solid rgba(148,163,184,.15);
+        display:none;flex-direction:column;gap:10px;padding:12px 16px
+      }
+      .menu-panel.open{display:flex}
+    }
+
+    /* Hero */
+    .hero{
+      padding:72px 0 48px;position:relative;overflow:hidden
+    }
+    .hero .wrap{
+      display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:26px
+    }
+    .badge{
+      display:inline-flex;align-items:center;gap:8px;
+      border:1px solid rgba(148,163,184,.25);border-radius:999px;padding:6px 10px;color:#cbd5e1;background:rgba(15,23,42,.6)
+    }
+    .hero h1 strong{background:linear-gradient(135deg,#fff,#b2caff);-webkit-background-clip:text;color:transparent}
+    .hero p{font-size:clamp(16px,2.3vw,18px);color:#cbd5e1}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .hero .media{
+      border:1px solid rgba(148,163,184,.18);border-radius:var(--radius);overflow:hidden;
+      background:linear-gradient(180deg,#0f172a,rgba(15,23,42,0));box-shadow:var(--shadow)
+    }
+    .hero .media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+    @media (max-width: 900px){
+      .hero .wrap{grid-template-columns:1fr}
+    }
+
+    /* Sections */
+    .section-title{margin-bottom:18px}
+    .muted{color:var(--muted)}
+
+    /* Cards */
+    .grid{display:grid;gap:16px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .grid-4{grid-template-columns:repeat(4,1fr)}
+    @media (max-width: 900px){
+      .grid-4{grid-template-columns:repeat(2,1fr)}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width: 600px){
+      .grid-3{grid-template-columns:1fr}
+      .grid-4{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+    }
+    .card{
+      border:1px solid rgba(148,163,184,.18);
+      background:linear-gradient(180deg,#0f172a,rgba(2,6,23,.6));
+      border-radius:var(--radius-sm);padding:16px;height:100%;
+      transition:transform .2s ease, border-color .2s ease
+    }
+    .card:hover{transform:translateY(-2px);border-color:rgba(148,163,184,.35)}
+    .icon{
+      width:40px;height:40px;border-radius:10px;display:grid;place-items:center;margin-bottom:10px;
+      background:linear-gradient(135deg,rgba(79,70,229,.2),rgba(15,122,229,.2));border:1px solid rgba(148,163,184,.2)
+    }
+    .stars{color:#fbbf24;letter-spacing:2px}
+
+    /* Gallery */
+    .gallery img{border-radius:12px;border:1px solid rgba(148,163,184,.18);aspect-ratio:4/3;object-fit:cover}
+
+    /* Table hours */
+    table{width:100%;border-collapse:separate;border-spacing:0 10px}
+    td{padding:10px 12px}
+    tr{background:linear-gradient(180deg,#0f172a,rgba(2,6,23,.6));border:1px solid rgba(148,163,184,.18)}
+    tr td:first-child{border-radius:10px 0 0 10px;color:#e2e8f0}
+    tr td:last-child{border-radius:0 10px 10px 0;text-align:right;color:#cbd5e1}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;border:1px solid rgba(148,163,184,.25)}
+
+    /* Contact */
+    .contact{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:18px
+    }
+    @media (max-width: 900px){.contact{grid-template-columns:1fr}}
+    .contact .panel{border:1px solid rgba(148,163,184,.18);border-radius:var(--radius);padding:16px;background:linear-gradient(180deg,#0f172a,rgba(2,6,23,.6))}
+    .contact .item{display:flex;gap:12px;align-items:flex-start;margin:10px 0}
+    .map{overflow:hidden;border-radius:var(--radius);border:1px solid rgba(148,163,184,.18)}
+    .map iframe{width:100%;height:320px;border:0;display:block}
+
+    form label{display:block;font-weight:600;margin:12px 0 6px;color:#dbeafe}
+    input,textarea{
+      width:100%;padding:12px 12px;border-radius:10px;border:1px solid rgba(148,163,184,.25);
+      background:#0b1326;color:#e5e7eb
+    }
+    input:focus,textarea:focus{outline:none;box-shadow:var(--ring);border-color:#6366f1}
+    textarea{min-height:120px;resize:vertical}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;font-weight:700;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0}
+    .btn.secondary{background:transparent;border:1px solid rgba(148,163,184,.25)}
+    .note{font-size:12px;color:#94a3b8}
+
+    /* Footer */
+    footer{border-top:1px solid rgba(148,163,184,.15);padding:28px 0 40px;color:#cbd5e1}
+    .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .social{display:flex;gap:10px}
+    .social a{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:#0f172a}
+
+    /* Utilities */
+    .reveal{opacity:0;transform:translateY(10px);transition:all .5s ease}
+    .reveal.show{opacity:1;transform:none}
+    #toTop{
+      position:fixed;right:16px;bottom:16px;width:42px;height:42px;border-radius:999px;border:1px solid rgba(148,163,184,.25);
+      background:#0f172a;color:#e2e8f0;display:none;align-items:center;justify-content:center;box-shadow:var(--shadow)
+    }
+    #toTop.show{display:flex}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="Officina Ippoliti Nicholas">
+        <span class="mark" aria-hidden="true">
+          <!-- Ingranaggio -->
+          <svg width="22" height="22" viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M19.14,12.94a7.49,7.49,0,0,0,.05-.94,7.49,7.49,0,0,0-.05-.94l2.11-1.65a.5.5,0,0,0,.12-.64l-2-3.46a.5.5,0,0,0-.6-.22l-2.49,1a7.34,7.34,0,0,0-1.63-.94l-.38-2.65A.5.5,0,0,0,13.8,1H10.2a.5.5,0,0,0-.49.42L9.33,4.07a7.34,7.34,0,0,0-1.63.94l-2.49-1a.5.5,0,0,0-.6.22l-2,3.46a.5.5,0,0,0,.12.64L5,11.06a7.49,7.49,0,0,0-.05.94,7.49,7.49,0,0,0,.05.94L2.89,14.59a.5.5,0,0,0-.12.64l2,3.46a.5.5,0,0,0,.6.22l2.49-1a7.34,7.34,0,0,0,1.63.94l.38,2.65a.5.5,0,0,0,.49.42h3.6a.5.5,0,0,0,.49-.42l.38-2.65a7.34,7.34,0,0,0,1.63-.94l2.49,1a.5.5,0,0,0,.6-.22l2-3.46a.5.5,0,0,0-.12-.64Zm-7.14,2.56A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z"/></svg>
+        </span>
+        Officina Ippoliti Nicholas
+      </a>
+
+      <nav class="desktop menu">
+        <a href="#servizi">Servizi</a>
+        <a href="#chi-siamo">Chi siamo</a>
+        <a href="#lavori">Lavori</a>
+        <a href="#recensioni">Recensioni</a>
+        <a href="#orari">Orari</a>
+        <a href="#contatti">Contatti</a>
+        <a class="ghost" href="tel:+39XXXXXXXXXX" aria-label="Chiama ora">Chiama</a>
+        <a class="cta" href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+
+      <div class="mobile">
+        <button id="menuToggle" aria-expanded="false" aria-controls="menuPanel" aria-label="Apri menu">☰</button>
+      </div>
+    </div>
+    <div id="menuPanel" class="menu-panel mobile" role="menu">
+      <a href="#servizi" role="menuitem">Servizi</a>
+      <a href="#chi-siamo" role="menuitem">Chi siamo</a>
+      <a href="#lavori" role="menuitem">Lavori</a>
+      <a href="#recensioni" role="menuitem">Recensioni</a>
+      <a href="#orari" role="menuitem">Orari</a>
+      <a href="#contatti" role="menuitem">Contatti</a>
+      <div style="display:flex;gap:10px;margin-top:6px">
+        <a class="ghost" href="tel:+39XXXXXXXXXX">Chiama</a>
+        <a class="cta" href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container wrap">
+      <div>
+        <span class="badge">Affidabilità, trasparenza e tempi certi</span>
+        <h1 class="reveal">
+          Officina <strong>Ippoliti Nicholas</strong><br/>
+          Meccanica, gomme, diagnosi ed elettrauto
+        </h1>
+        <p class="reveal" style="transition-delay:.05s">
+          Tagliandi in garanzia, ricarica clima, sostituzione pneumatici e diagnosi computerizzata.
+          Siamo qui per rimettere la tua auto al top.
+        </p>
+        <div class="hero-cta reveal" style="transition-delay:.1s">
+          <a class="cta" href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Prenota su WhatsApp">Prenota su WhatsApp</a>
+          <a class="ghost" href="#servizi">Scopri i servizi</a>
+        </div>
+      </div>
+      <div class="media reveal" style="transition-delay:.15s">
+        <!-- Sostituisci con una tua immagine (stesso rapporto 4:3 consigliato) -->
+        <img src="https://placehold.co/960x720/0b1220/94a3b8?text=Foto+Officina" alt="Officina Ippoliti Nicholas - vista interna" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </main>
+
+  <!-- Servizi -->
+  <section id="servizi" class="container">
+    <h2 class="section-title reveal">Servizi dell’officina</h2>
+    <p class="muted reveal" style="margin-bottom:16px">Assistenza completa per auto e veicoli leggeri.</p>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <div class="icon" aria-hidden="true">🔧</div>
+        <h3>Meccanica e tagliandi</h3>
+        <p>Tagliandi in garanzia, freni, sospensioni, distribuzione e manutenzione ordinaria/straordinaria.</p>
+      </div>
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="icon" aria-hidden="true">🧰</div>
+        <h3>Diagnosi elettronica</h3>
+        <p>Strumentazione OBD per diagnosi errori, reset service e aggiornamenti dove possibile.</p>
+      </div>
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="icon" aria-hidden="true">🛞</div>
+        <h3>Pneumatici e assetto</h3>
+        <p>Estivi/invernali/quattro stagioni, equilibratura e convergenza.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon" aria-hidden="true">🌬️</div>
+        <h3>Climatizzazione</h3>
+        <p>Controllo perdite, sanificazione abitacolo e ricarica gas clima R134a/R1234yf.</p>
+      </div>
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="icon" aria-hidden="true">🔋</div>
+        <h3>Elettrauto</h3>
+        <p>Batterie, alternatori, motorini d’avviamento, luci e impianto elettrico.</p>
+      </div>
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="icon" aria-hidden="true">📄</div>
+        <h3>Pre-revisione</h3>
+        <p>Check completo e preparazione veicolo per revisione periodica.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chi siamo -->
+  <section id="chi-siamo" class="container">
+    <div class="grid grid-2">
+      <div class="reveal">
+        <h2 class="section-title">Chi siamo</h2>
+        <p>Professionalità artigianale e strumenti moderni. Consulenza chiara, preventivi trasparenti e ricambi di qualità.</p>
+        <p>Seguiamo i piani di manutenzione ufficiali, mantenendo la garanzia del costruttore dove previsto.</p>
+        <div class="chip" style="margin-top:10px">Tempi certi e aggiornamenti durante i lavori</div>
+      </div>
+      <div class="reveal" style="transition-delay:.08s">
+        <!-- Sostituisci con foto team/officina -->
+        <img src="https://placehold.co/960x720/0b1220/94a3b8?text=Team" alt="Team e officina" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- Lavori / Galleria -->
+  <section id="lavori" class="container">
+    <h2 class="section-title reveal">Alcuni lavori</h2>
+    <p class="muted reveal" style="margin-bottom:16px">Sostituisci le immagini con i tuoi interventi.</p>
+    <div class="grid grid-3 gallery">
+      <img class="reveal" src="https://placehold.co/800x600?text=Foto+1" alt="Intervento 1" loading="lazy" decoding="async">
+      <img class="reveal" src="https://placehold.co/800x600?text=Foto+2" alt="Intervento 2" loading="lazy" decoding="async" style="transition-delay:.05s">
+      <img class="reveal" src="https://placehold.co/800x600?text=Foto+3" alt="Intervento 3" loading="lazy" decoding="async" style="transition-delay:.1s">
+      <img class="reveal" src="https://placehold.co/800x600?text=Foto+4" alt="Intervento 4" loading="lazy" decoding="async">
+      <img class="reveal" src="https://placehold.co/800x600?text=Foto+5" alt="Intervento 5" loading="lazy" decoding="async" style="transition-delay:.05s">
+      <img class="reveal" src="https://placehold.co/800x600?text=Foto+6" alt="Intervento 6" loading="lazy" decoding="async" style="transition-delay:.1s">
+    </div>
+
+    <!-- Video: puoi sostituire con <video> locale oppure un embed YouTube -->
+    <div class="reveal" style="margin-top:18px">
+      <div class="card" style="padding:0;overflow:hidden">
+        <div style="aspect-ratio:16/9">
+          <!-- Esempio YouTube: sostituisci ID -->
+          <iframe
+            title="Video in officina"
+            width="100%" height="100%" loading="lazy"
+            src="https://www.youtube.com/embed/VIDEO_ID?rel=0&modestbranding=1"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+      <p class="note" style="margin-top:8px">In alternativa usa un file locale:
+        <code>&lt;video controls src="tuo-video.mp4" poster="frame.jpg"&gt;&lt;/video&gt;</code>
+      </p>
+    </div>
+  </section>
+
+  <!-- Recensioni -->
+  <section id="recensioni" class="container">
+    <h2 class="section-title reveal">Cosa dicono i clienti</h2>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <div class="stars" aria-label="Valutazione 5 su 5">★★★★★</div>
+        <p>Preventivo chiaro e lavoro impeccabile. Auto pronta nei tempi.</p>
+        <p class="muted">— Luca R.</p>
+      </div>
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="stars" aria-label="Valutazione 5 su 5">★★★★★</div>
+        <p>Risolto un problema elettrico che altri non trovavano. Consigliati!</p>
+        <p class="muted">— Sara P.</p>
+      </div>
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="stars" aria-label="Valutazione 4.5 su 5">★★★★☆</div>
+        <p>Gentili e professionali, ottimo servizio gomme e convergenza.</p>
+        <p class="muted">— Marco D.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Orari -->
+  <section id="orari" class="container">
+    <h2 class="section-title reveal">Orari di apertura</h2>
+    <div class="grid grid-2">
+      <div class="reveal">
+        <table aria-describedby="note-orari">
+          <tr><td>Lunedì</td><td>08:30–12:30 · 14:30–18:30</td></tr>
+          <tr><td>Martedì</td><td>08:30–12:30 · 14:30–18:30</td></tr>
+          <tr><td>Mercoledì</td><td>08:30–12:30 · 14:30–18:30</td></tr>
+          <tr><td>Giovedì</td><td>08:30–12:30 · 14:30–18:30</td></tr>
+          <tr><td>Venerdì</td><td>08:30–12:30 · 14:30–18:30</td></tr>
+          <tr><td>Sabato</td><td>09:00–12:30</td></tr>
+          <tr><td>Domenica</td><td>Chiuso</td></tr>
+        </table>
+        <p id="note-orari" class="note">Modifica gli orari secondo la tua disponibilità.</p>
+      </div>
+      <div class="reveal" style="transition-delay:.06s">
+        <div class="chip">Tempi medi tagliando: 2–4 ore</div><br/>
+        <div class="chip">Sostituzione gomme: ~60–90 min</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contatti -->
+  <section id="contatti" class="container">
+    <h2 class="section-title reveal">Contatti e prenotazioni</h2>
+    <div class="contact">
+      <div class="panel reveal">
+        <div class="item">
+          <div class="icon" aria-hidden="true">📍</div>
+          <div>
+            <strong>Indirizzo</strong>
+            <p style="margin:4px 0 0">Via Nome della Via 123, CAP Città (PR)</p>
+            <p class="note">Sostituisci con il tuo indirizzo</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon" aria-hidden="true">📞</div>
+          <div>
+            <strong>Telefono</strong>
+            <p style="margin:4px 0 0"><a href="tel:+39XXXXXXXXXX">+39 XXX XXX XXXX</a></p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon" aria-hidden="true">✉️</div>
+          <div>
+            <strong>Email</strong>
+            <p style="margin:4px 0 0"><a href="mailto:info@tuodominio.it">info@tuodominio.it</a></p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon" aria-hidden="true">💬</div>
+          <div>
+            <strong>WhatsApp</strong>
+            <p style="margin:4px 0 0"><a href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener">Scrivici su WhatsApp</a></p>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:10px">
+          <a class="ghost" href="tel:+39XXXXXXXXXX">Chiama ora</a>
+          <a class="cta" href="https://wa.me/39XXXXXXXXXX" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="panel reveal" style="transition-delay:.06s">
+        <form id="contactForm">
+          <label for="nome">Nome e cognome</label>
+          <input id="nome" name="nome" type="text" placeholder="Il tuo nome" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="nome@email.it" />
+          <label for="telefono">Telefono</label>
+          <input id="telefono" name="telefono" type="tel" placeholder="+39 ..." />
+          <label for="messaggio">Messaggio</label>
+          <textarea id="messaggio" name="messaggio" placeholder="Es. tagliando auto, targa, disponibilità"></textarea>
+          <div style="display:flex;gap:10px;align-items:center;margin-top:12px">
+            <button class="btn" type="submit">Invia richiesta</button>
+            <span class="note">Il form apre la tua app email (mailto). Puoi integrare Formspree/Netlify se vuoi invii serverless.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:18px">
+      <div class="map">
+        <!-- Sostituisci la query con il tuo nome/indirizzo preciso -->
+        <iframe
+          title="Mappa Officina Ippoliti Nicholas"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Officina%20Ippoliti%20Nicholas&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;font-weight:700">
+          <span class="logo"><span class="mark" aria-hidden="true"></span>Officina Ippoliti Nicholas</span>
+        </div>
+        <p class="note" style="margin-top:8px">
+          © <span id="year"></span> Officina Ippoliti Nicholas • P.IVA 00000000000
+        </p>
+      </div>
+      <div>
+        <div class="social">
+          <a href="https://wa.me/39XXXXXXXXXX" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+          <a href="https://instagram.com/tuoaccount" aria-label="Instagram" target="_blank" rel="noopener">📸</a>
+          <a href="https://facebook.com/tuopagina" aria-label="Facebook" target="_blank" rel="noopener">👍</a>
+          <a href="mailto:info@tuodominio.it" aria-label="Email">✉️</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Torna su">⬆️</button>
+
+  <!-- Schema.org LocalBusiness (AutoRepair) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Officina Ippoliti Nicholas",
+    "description": "Officina meccanica: tagliandi, diagnosi, gomme, elettrauto, clima.",
+    "image": "https://tuo-dominio-o-github-pages-url/og-image.jpg",
+    "url": "https://tuo-dominio-o-github-pages-url/",
+    "telephone": "+39XXXXXXXXXX",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Nome della Via 123",
+      "addressLocality": "Città",
+      "postalCode": "CAP",
+      "addressCountry": "IT"
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"18:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"12:30"}
+    ],
+    "sameAs": [
+      "https://instagram.com/tuoaccount",
+      "https://facebook.com/tuopagina"
+    ]
+  }
+  </script>
+
+  <script>
+    // Mobile menu
+    const btn = document.getElementById('menuToggle');
+    const panel = document.getElementById('menuPanel');
+    btn?.addEventListener('click', () => {
+      const open = panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    panel?.querySelectorAll('a').forEach(a => a.addEventListener('click', ()=> {
+      panel.classList.remove('open'); btn.setAttribute('aria-expanded','false');
+    }));
+
+    // Back to top
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) toTop.classList.add('show'); else toTop.classList.remove('show');
+    });
+    toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, { threshold:.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mailto form submit
+    const form = document.getElementById('contactForm');
+    form?.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const tel = document.getElementById('telefono').value.trim();
+      const msg = document.getElementById('messaggio').value.trim();
+      const to = 'info@tuodominio.it'; // Sostituisci
+      const subject = encodeURIComponent('Richiesta informazioni dal sito');
+      const body = encodeURIComponent(
+        `Nome: ${nome}\nEmail: ${email}\nTelefono: ${tel}\n\nMessaggio:\n${msg}\n\nInviato dal sito Officina Ippoliti Nicholas`
+      );
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
